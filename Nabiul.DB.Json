@@ -6,7 +6,7 @@
     "taglineHighlight": "Web Utilities",
     "subtitle": "Clean, fast online tools organized neatly by category so you can find what you need in seconds.",
     "searchPlaceholder": "Search tools in Probrofinity DCS...",
-    "footer": "© 2026 Probrofinity DCS. All rights reserved.",
+    "footer": "© Probrofinity DCS. All rights reserved.",
     "allToolsUrl": "index.php",
     "navTitle": "Categories",
     "profileUrl": "profile.php"
@@ -20,7 +20,7 @@
   "repos": [
     {
       "id": "main-repo",
-      "url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/tools.json",
+      "url": "https://raw.githubusercontent.com/probrofinity/Probrofinity-DCS/refs/heads/main/Nabiul.DB.Json",
       "label": "Main Tools"
     }
   ],

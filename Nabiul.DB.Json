@@ -1,0 +1,117 @@
+{
+  "site": {
+    "name": "Probrofinity DCS",
+    "logo": "dcs.svg",
+    "tagline": "All-in-One",
+    "taglineHighlight": "Web Utilities",
+    "subtitle": "Clean, fast online tools organized neatly by category so you can find what you need in seconds.",
+    "searchPlaceholder": "Search tools in Probrofinity DCS...",
+    "footer": "© 2026 Probrofinity DCS. All rights reserved.",
+    "allToolsUrl": "index.php",
+    "navTitle": "Categories",
+    "profileUrl": "profile.php"
+  },
+  "theme": {
+    "brand": "#0d9488",
+    "brandDark": "#0f766e",
+    "brandSoft": "#f0fdfa",
+    "nameGradient": ["#0d9488", "#0284c7", "#7c3aed"]
+  },
+  "repos": [
+    {
+      "id": "main-repo",
+      "url": "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/tools.json",
+      "label": "Main Tools"
+    }
+  ],
+  "categories": [
+    { "id": "Developer",   "name": "Developer",   "color": "#0d9488", "softColor": "#f0fdfa", "icon": "code" },
+    { "id": "Media Tools", "name": "Media Tools", "color": "#7c3aed", "softColor": "#f5f3ff", "icon": "video" },
+    { "id": "Telegram",    "name": "Telegram",    "color": "#0284c7", "softColor": "#f0f9ff", "icon": "send" },
+    { "id": "Utilities",   "name": "Utilities",   "color": "#ea580c", "softColor": "#fff7ed", "icon": "tool" }
+  ],
+  "tools": [
+    {
+      "id": "Aadhaar",
+      "title": "Aadhaar Genaretor",
+      "category": "Developer",
+      "url": "tool/base64",
+      "icon": "https://www.svgrepo.com/show/517631/maadhaar.svg",
+      "keywords": "aadhaar adhar card genaretor",
+      "featured": true
+    },
+    {
+      "id": "Driving licence",
+      "title": "Driving licence genaretor",
+      "category": "Developer",
+      "url": "tool/php-encoder",
+      "icon": "https://www.svgrepo.com/show/18293/driving-school.svg",
+      "keywords": "Driving  license driv"
+    },
+    {
+      "id": "ig-video-downloader",
+      "title": "Instagram Video Downloader",
+      "category": "Media Tools",
+      "url": "tool/ig-video-downloader/",
+      "icon": "uploads/icons/icon_1798140809_cf7ea8f9.png",
+      "keywords": "instagram ig video download reels"
+    },
+    {
+      "id": "yt-thumbnail-downloader",
+      "title": "YouTube Thumbnail Downloader",
+      "category": "Media Tools",
+      "url": "tool/yt-thumbnail-downloader/",
+      "icon": "uploads/icons/icon_1798134742_39eb1157.png",
+      "keywords": "youtube yt thumbnail download"
+    },
+    {
+      "id": "telegram-bot-dashboard",
+      "title": "Telegram Bot Dashboard",
+      "category": "Telegram",
+      "url": "tool/telegram-bot-dashboard",
+      "icon": "uploads/icons/icon_1798134003_e6fb94b4.png",
+      "keywords": "telegram bot dashboard manage"
+    },
+    {
+      "id": "webhook-generator",
+      "title": "Telegram Bot Webhook Setup",
+      "category": "Telegram",
+      "url": "tool/webhook-generator",
+      "icon": "uploads/icons/icon_1797205242_10d27398.jpg",
+      "keywords": "telegram webhook setup bot"
+    },
+    {
+      "id": "imei-checker",
+      "title": "IMEI Info Checker",
+      "category": "Utilities",
+      "url": "/tool/imei-checker/",
+      "icon": "uploads/icons/icon_1798279265_ade84da3.jpg",
+      "keywords": "imei check info device"
+    },
+{
+      "id": "Probrofinity",
+      "title": "Finity Help ",
+      "category": "Utilities",
+      "url": "/tool/imei-checker/",
+      "icon": "uploads/icons/icon_1798279265_ade84da3.jpg",
+      "keywords": "imei check info device"
+    },
+{
+      "id": "imei-er",
+      "title": "dcs",
+      "category": "Developer",
+      "url": "/tool/imei-checker/",
+      "icon": "uploads/icons/icon_1798279265_ade84da3.jpg",
+      "keywords": "imei check info device"
+    },
+    {
+      "id": "qr-tool",
+      "title": "QR Maker & Reader",
+      "category": "Utilities",
+      "url": "tool/QR",
+      "icon": "uploads/icons/icon_1798016059_7796fab4.png",
+      "keywords": "qr code maker reader scan generate",
+      "featured": true
+    }
+  ]
+}

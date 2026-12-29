@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "Probrofinity",
-    "logo": "https://www.svgrepo.com/show/375914/tools.svg",
+    "logo": "file:///android_asset/tools.svg",
     "tagline": "All-in-One",
     "taglineHighlight": "Web Utilities",
     "subtitle": "Clean, fast online tools organized neatly by category so you can find what you need in seconds.",
